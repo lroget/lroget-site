@@ -12,6 +12,8 @@ cuerpo: |
 
   El taller es parte de Identificación y Cuidado de Nuestra Flora Nativa, un proyecto de la Fundación Argentina de Integración y Desarrollo dentro del Fondo de Acción Climática para Jóvenes de Vicente López, de la Municipalidad de Vicente López y Bloomberg Philanthropies. Coordino el proyecto. Los registros van al proyecto "Nuestra Flora Nativa, Vicente López" de iNaturalist, que tiene un subproyecto por cada nodo del paseo costero: Parque Natural La Lucila, Nodo San Martín, Nodo Lavalle y Nodo Raggio.
 fotos:
+  - imagen: /img/entradas/flora-nativa-vicente-lopez-flyer.webp
+    epigrafe: El afiche del taller
   - imagen: /img/entradas/flora-nativa-vicente-lopez-taller.webp
     epigrafe: Durante el taller, en el paseo costero de Vicente López
   - imagen: /img/entradas/flora-nativa-vicente-lopez-recorrida.webp
