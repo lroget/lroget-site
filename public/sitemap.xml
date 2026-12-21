@@ -79,6 +79,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lroget.com/en/institutions/"/>
   </url>
 <!--entradas-->
+  <url><loc>https://lroget.com/encuentros/taller-de-flora-nativa-vicente-lopez/</loc><lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lroget.com/encuentros/taller-de-flora-nativa-vicente-lopez/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lroget.com/en/gatherings/taller-de-flora-nativa-vicente-lopez/"/>
+  </url>
+  <url><loc>https://lroget.com/en/gatherings/taller-de-flora-nativa-vicente-lopez/</loc><lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lroget.com/encuentros/taller-de-flora-nativa-vicente-lopez/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lroget.com/en/gatherings/taller-de-flora-nativa-vicente-lopez/"/>
+  </url>
   <url><loc>https://lroget.com/encuentros/vicente-lopez-escuelas-sustentables/</loc><lastmod>2026-11-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://lroget.com/encuentros/vicente-lopez-escuelas-sustentables/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lroget.com/en/gatherings/vicente-lopez-escuelas-sustentables/"/>

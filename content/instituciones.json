@@ -923,6 +923,21 @@
     "en": "Winter Safari at the Campo de Mayo Defense Urban Reserve (5 Aug 2023), with ArgentiNat."
    },
    "muro": false
+  },
+  {
+   "id": "fadi",
+   "grupo": "ciencia",
+   "pagina": "encuentros",
+   "anio": "2026",
+   "nombre": {
+    "es": "Fundación Argentina de Integración y Desarrollo",
+    "en": "Fundación Argentina de Integración y Desarrollo"
+   },
+   "rotulo": {
+    "es": "Coordino proyectos del Fondo de Acción Climática para Jóvenes de Vicente López, entre ellos Identificación y Cuidado de Nuestra Flora Nativa.",
+    "en": "I coordinate projects of the Vicente López Youth Climate Action Fund, among them Identification and Care of Our Native Flora."
+   },
+   "muro": false
   }
  ],
  "otros_medios": {
